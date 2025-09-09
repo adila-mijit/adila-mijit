@@ -1,16 +1,21 @@
-## Hi there 👋
+| 这个作业属于哪个课程 | https://edu.cnblogs.com/campus/gdgy/Class12Grade23ComputerScience |
 
-<!--
-**adila-mijit/adila-mijit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| .... | .... |
 
-Here are some ideas to get you started:
+| 这个作业要求在哪里 | https://edu.cnblogs.com/campus/gdgy/Class12Grade23ComputerScience/homework/13469 |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 这个作业的目标 | 创建Github账号，建立个人技术博客并学会正确使用。写自我介绍，对课程提出5个想搞懂的问题，写在这个课程想得到的收获 |
+
+一、自我介绍
+性格比较内向，喜欢听音乐、拍照、旅游。想去很多地方旅游，想去的地方慢慢攒钱去玩儿。喜欢拍照记录生活，对别人平平无奇的地方可能是我的灵感来源。
+
+二、软工五问
+1.核心内容是什么，我们会学哪些必要的开发方法？
+2.理论怎么样才能真正指导实践，跟实践结合？
+3.敏捷开发是万能的吗？
+4.如何保证软件的质量？
+5.怎么知道自己需要维护的部分有哪些
+
+三、想要得到的收获
+1.学会开发一个比较完整的软件
+2.学会怎么维护软件
